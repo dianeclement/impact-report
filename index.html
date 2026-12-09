@@ -57,7 +57,9 @@
   .purpose{border:1px solid var(--rule-strong);border-left:4px solid var(--accent);
     background:var(--surface-alt);padding:20px 24px;margin:0 0 30px}
   .purpose h2{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
-    color:var(--accent);margin:0 0 16px}
+    color:var(--accent);margin:0 0 14px}
+  .purpose .ask{margin:0 0 18px;padding:0 0 16px;border-bottom:1px solid var(--rule);
+    font-size:14.5px;line-height:1.55;color:var(--ink-2)}
   .q-item{display:flex;gap:16px;align-items:flex-start}
   .q-item+.q-item{margin-top:18px;padding-top:18px;border-top:1px solid var(--rule)}
   .q-num{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:28px;line-height:1;
@@ -310,22 +312,38 @@
   <h1>Coaching Impact Report</h1>
   <div class="h1-rule"></div>
   <div class="meta">
-    <span><b>Window</b> 22 Jun – 7 Dec 2026 &middot; 168 days in role</span>
+    <span><b>Window</b> 22 Jun – 9 Dec 2026 &middot; 170 days in role</span>
     <span><b>Prepared by</b> Diane Clement, Head of Academic Coaching</span>
     <span><b>For</b> Paul Warren &middot; Bernhard Baernthaler &middot; Guilherme Colombo</span>
     <span><b>Read time</b> 2 min summary &middot; 9 min in full &middot; appendix optional</span>
   </div>
 
   <div class="purpose">
-    <h2>Why this document exists</h2>
+    <h2>What this is</h2>
+    <p class="ask">I moved into Head of Academic Coaching on <b>22 June</b>, on trial. This is the 170-day
+      record, and the case for making the role permanent. Three parts: what I run, what changed under me, and
+      the part of it that keeps paying after the headcount question is settled.</p>
 
     <div class="q-item">
       <span class="q-num">1</span>
       <div class="q-body">
-        <p class="q-lead">Five months in, is coaching measurably better than it was when I started?</p>
-        <p class="q-sub">In June none of this could be answered in numbers. There was no measure of whether a
-          session was any good, no count of who was reached, and no way to tell a good week from a bad one.
-          There is now, and it splits into three parts.</p>
+        <p class="q-lead">What I run.</p>
+        <p class="q-sub">Academic coaching is the catch layer. When an app stops working for a student, a coach
+          gets them moving again &mdash; coaches do not teach, the app teaches. I own the whole path: who is
+          offered a session and when, whether it happens, what happens inside it, and what the organisation
+          learns from it. That is <b>127 sessions a day</b> across Alpha campuses and other private schools,
+          <b>a five-question standard every session is graded against within a day</b>, and <b>a classified
+          record of why each student was stuck</b>. In June the sessions happened; none of the three ways of
+          knowing whether they were any good existed.</p>
+      </div>
+    </div>
+
+    <div class="q-item">
+      <span class="q-num">2</span>
+      <div class="q-body">
+        <p class="q-lead">What changed under me.</p>
+        <p class="q-sub">The question I set in June was whether coaching could be made measurably better rather
+          than merely busier. It splits three ways.</p>
         <div class="q-rows">
           <div class="q-row">
             <span class="q-label">Capacity</span>
@@ -355,14 +373,17 @@
     </div>
 
     <div class="q-item">
-      <span class="q-num">2</span>
+      <span class="q-num">3</span>
       <div class="q-body">
-        <p class="q-lead">Coaching produces something nothing else at Alpha produces.</p>
+        <p class="q-lead">What it produces that nothing else does &mdash; and why that outlasts any headcount.</p>
         <p class="q-sub">A completed session is the one place a student is observed at the moment an app stops
           working for them, and asked why. Across 1,164 classified sessions, <b>seven findings in ten point at
           the app or the content, not at the student</b> &mdash; a ranked defect queue for the build teams,
           produced as a by-product of unblocking students. Section 2 is the case for that, and it is the part
-          of this function that would be hardest to rebuild.</p>
+          of this function that would be hardest to rebuild. It is also the only part that gets cheaper with
+          time: every defect the queue retires is a student who never gets stuck and never needs the session.
+          People catching students one at a time is the expensive way to run this &mdash; the queue is how it
+          stops being necessary. That is the part I am asking to keep running.</p>
       </div>
     </div>
   </div>
@@ -414,11 +435,12 @@
 <div class="verdict">
   <h2>If you read nothing else</h2>
   <ul>
+    <li><strong>The work this absorbs does not disappear if it stops.</strong> Of the <strong>1,164</strong> classified sessions in section 2, seven in ten ended in a defect in the app or the content. Caught in a session, each costs a few coach-minutes and leaves a logged, classified record. Uncaught, the same problems arrive one student at a time, as tickets, on somebody else&rsquo;s queue.</li>
     <li><strong>Capacity: answered.</strong> Completed sessions up <strong>69%</strong> (75 &rarr; 127 a day), no-shows <strong>25.5% &rarr; 18.6%</strong>, wait <strong>six school days &rarr; one</strong>.</li>
     <li><strong>Consistency: answered.</strong> Sessions passing the rubric <strong>3.5% &rarr; 22.7%</strong> across 1,897 graded sessions. Every dimension improved.</li>
     <li><strong>Academic outcomes: level.</strong> Coaching unblocks, it does not teach, so parity is the target. Coached students come out <strong>&minus;0.9 points</strong> against matched uncoached students, three of five intervals crossing zero &mdash; having arrived stuck. Language and Science are behind, at &minus;3.4 and &minus;3.5. The test stops at 13 November, before the consistency gains. <strong>It re-runs on 15 December.</strong></li>
     <li><strong>The real problem is aim, not quality.</strong> About <strong>2%</strong> of students who start struggling are coached by the next school day, and <strong>85 of the 100 students with the most failed tests</strong> have had no call in that subject.</li>
-    <li><strong>Coaching also shows why students get stuck.</strong> Seven in ten classified sessions point at the app or the content, not the student: a ranked defect queue nothing else produces.</li>
+    <li><strong>The durable asset is the queue, not the headcount.</strong> The same sessions that unblock students produce a ranked list of what is actually breaking &mdash; by course, by volume, with an owner against each line. Acted on, it is the route to the platform not creating the problem in the first place, which is the only version of this that scales without people. Nothing else at Alpha produces it, and section 2 shows it is currently being thrown away.</li>
   </ul>
   
 </div>
@@ -1736,7 +1758,7 @@
 
 <footer>
   <p style="margin:0">
-    <strong>This page is a snapshot published on 7 December 2026.</strong> The living version is the
+    <strong>This page is a snapshot published on 9 December 2026.</strong> The living version is the
     Claude artifact it was exported from; changes made there do not appear here.
     Figures read from the coaching data source on 7 December 2026, nightly load of that day
     (full rebuild 05:37, dashboard and ledger 11:59). Session counts cover coaching sessions of every
